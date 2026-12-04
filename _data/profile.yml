@@ -6,14 +6,14 @@ role: "Integrated M.S.–Ph.D. student"
 department: "Mathematical Sciences"
 institution: "KAIST"
 location: "Daejeon, South Korea"
-email: "fisherson0225@kaist.ac.kr"
+email: "msshin03@kaist.ac.kr"
 advisor:
   name: "Prof. Beomjun Choi"
   url: "https://sites.google.com/site/mathbeomjun/"
 former_lab:
   name: "OptiML"
   url: "https://chulheeyun.github.io/"
-about: "I am a graduate researcher at KAIST working at the interface of analysis, probability, optimal transport, and theoretical machine learning. My interests include Wasserstein gradient flows, McKean–Vlasov equations, mean-field learning dynamics, and the mathematical structure of Transformer models."
+about: "My research field is PDEs and AI Theory."
 research_tags:
   - "Optimal transport"
   - "Wasserstein gradient flows"
