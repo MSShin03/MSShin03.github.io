@@ -3,8 +3,8 @@ layout: default
 ---
 {% assign p = site.data.profile %}
 <section class="hero shell" id="top"><div class="hero-copy">
-<h1>Minseop Shin.</h1><p class="hero-role">{{ p.role }} <span class="role-separator">/</span> {{ p.institution }}</p>
-<p class="hero-intro">I am advised by <a href="{{ p.advisor.url }}" target="_blank" rel="noopener noreferrer">{{ p.advisor.name }}</a>. I was previously an intern at <a href="{{ p.former_lab.url }}" target="_blank" rel="noopener noreferrer">{{ p.former_lab.name }}</a>.</p>
+<h1>Minseop Shin.</h1><p class="hero-role">{{ p.role }} <span class="role-separator">/</span> KAIST MAS</p>
+<p class="hero-intro">Hello! I am a graduate student studying PDEs and AI theory. I am fortunate to be advised by <a href="{{ p.advisor.url }}" target="_blank" rel="noopener noreferrer">{{ p.advisor.name }}</a>. Previously, I was an intern at <a href="{{ p.former_lab.url }}" target="_blank" rel="noopener noreferrer">{{ p.former_lab.name }}</a>.</p>
 <div class="social-links" aria-label="Academic and professional links">
 {% assign scholar_url = p.links.google_scholar | default: 'https://scholar.google.com/scholar?q=%22Minseop%20Shin%22' %}
 {% assign linkedin_url = p.links.linkedin | default: 'https://www.linkedin.com/search/results/people/?keywords=Minseop%20Shin%20KAIST' %}

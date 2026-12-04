@@ -7,7 +7,6 @@ layout_class: cv-page
 <div class="cv-toolbar shell"><a class="back-link" href="{{ '/' | relative_url }}">← Back to homepage</a><div class="cv-actions">{% if p.links.cv_pdf != "" %}<a class="print-btn" href="{{ p.links.cv_pdf | relative_url }}" download>Download PDF CV ↗</a>{% endif %}<button class="print-btn" type="button" onclick="window.print()">Print / Save as PDF ↗</button></div></div>
 <article class="cv-document">
 <div class="cv-header"><div><p class="eyebrow">Curriculum vitae</p><h1>{{ p.name }}</h1><p>{{ p.role }} · {{ p.department }}, {{ p.institution }}</p></div><div class="cv-contact"><a href="mailto:{{ p.email }}">{{ p.email }}</a><span>{{ p.location }}</span></div></div>
-<section class="cv-section"><h2>Research interests</h2><p>{{ p.research_tags | join: ' · ' }}</p></section>
 <section class="cv-section"><h2>Education</h2>{% for item in p.education %}
 <div class="cv-row"><div><strong>{{ item.school }}</strong><p>{{ item.qualification }}</p>{% if item.detail != blank %}<p class="cv-muted">{{ item.detail }}</p>{% endif %}</div><span>{{ item.dates }}</span></div>
 {% endfor %}</section>
