@@ -7,7 +7,12 @@ department: "Mathematical Sciences"
 institution: "KAIST"
 location: "Daejeon, South Korea"
 email: "fisherson0225@kaist.ac.kr"
-intro: "I study the long-time behavior of nonlinear dynamics on spaces of probability measures, and their connections to optimization and the mathematical foundations of machine learning."
+advisor:
+  name: "Prof. Beomjun Choi"
+  url: "https://sites.google.com/site/mathbeomjun/"
+former_lab:
+  name: "OptiML"
+  url: "https://chulheeyun.github.io/"
 about: "I am a graduate researcher at KAIST working at the interface of analysis, probability, optimal transport, and theoretical machine learning. My interests include Wasserstein gradient flows, McKean–Vlasov equations, mean-field learning dynamics, and the mathematical structure of Transformer models."
 research_tags:
   - "Optimal transport"
@@ -35,17 +40,15 @@ experience:
   - title: "Undergraduate Research Program (URP)"
     organization: "Optimization & Machine Learning (OptiML) Laboratory, KAIST"
     dates: "Fall 2025"
-    detail: "Supervisor: Prof. Chulhee (Charlie) Yun"
   - title: "Research Intern (KAIRI)"
     organization: "Optimization & Machine Learning (OptiML) Laboratory, KAIST"
     dates: "Jan 2025 – Feb 2026"
-    detail: "Research in theoretical machine learning"
 
 honors:
   - title: "Kim Young-Han Global Leader Scholarship (김영한 글로벌리더장학금)"
     institution: "KAIST"
     date: "2024"
-    url: "https://ee.kaist.ac.kr/notices/9670/"
+    url: "https://www.kaist.ac.kr/kr/html/edu/03110503.html"
 
 presentations:
   - event: "LeT Workshop 2026"
@@ -53,10 +56,10 @@ presentations:
     date: "Oct 2026"
     location: "POSTECH, Pohang, South Korea"
     url: "https://let-workshop.github.io/2026/"
-  - event: "KAIST–ECNU Joint Workshop"
+  - event: "KAIST–ECNU Joint Workshop on Geometric Analysis and Differential Geometry"
     type: "Poster presentation"
-    date: ""
-    location: ""
+    date: "Nov 6, 2026"
+    location: "KAIST, Daejeon, South Korea"
     url: ""
 
 # Add an official graduation honor only if verified from the diploma or transcript.
