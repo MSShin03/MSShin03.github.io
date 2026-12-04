@@ -13,7 +13,7 @@ advisor:
 former_lab:
   name: "OptiML"
   url: "https://chulheeyun.github.io/"
-about: "My research field is PDEs and AI Theory."
+about: "My research fields are analysis of PDE and AI theory. In particular, I am interested in the following themes:"
 research_tags:
   - "Optimal transport"
   - "Wasserstein gradient flows"
