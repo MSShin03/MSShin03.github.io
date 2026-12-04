@@ -33,7 +33,7 @@ education:
   - school: "KAIST"
     qualification: "B.S. in Mathematical Sciences"
     dates: "Mar 2022 – Aug 2026"
-    detail: "GPA: 3.99 / 4.3"
+    detail: "GPA: 3.98 / 4.3 · Converted score (백분위): 96.8 / 100"
 
 experience:
   - title: "Undergraduate Research Program (URP)"
@@ -60,6 +60,11 @@ presentations:
     date: "Nov 6, 2026"
     location: "KAIST, Daejeon, South Korea"
     url: ""
+
+leadership:
+  - role: "Student Conductor"
+    organization: "KAIST Orchestra"
+    dates: "2024"
 
 # Add an official graduation honor only if verified from the diploma or transcript.
 last_reviewed: "December 2026"

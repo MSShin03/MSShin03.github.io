@@ -27,4 +27,10 @@ layout_class: cv-page
 {% endfor %}
 </section>{% endif %}
 
+{% if p.leadership.size > 0 %}
+<section class="cv-section"><h2>Leadership &amp; Activities</h2>
+{% for item in p.leadership %}
+<div class="cv-row"><div><strong>{{ item.role }}</strong><p>{{ item.organization }}</p></div><span>{{ item.dates }}</span></div>
+{% endfor %}
+</section>{% endif %}
 </article>
