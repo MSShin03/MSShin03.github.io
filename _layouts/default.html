@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261204-advisor-compact">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20261214-cv-icon">
 {% if page.math %}<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>{% endif %}
 </head>
 <body class="{{ page.layout_class }}">
@@ -20,7 +20,6 @@
 {% if site.posts.size > 0 %}<a href="{{ '/notes/' | relative_url }}">Notes</a>{% endif %}
 <a href="{{ '/#background' | relative_url }}">Background</a>
 {% if site.data.profile.leadership.size > 0 %}<a href="{{ '/#leadership' | relative_url }}">Services</a>{% endif %}
-<a href="{{ '/cv/' | relative_url }}">CV</a>
 </nav></div></header>
 <main>{{ content }}</main>
 <footer class="site-footer"><div class="shell footer-inner"><div><strong>{{ site.data.profile.name }}</strong> · {{ site.data.profile.institution }} · {{ site.data.profile.location }}</div><div><a href="mailto:{{ site.data.profile.email }}">Email</a> · Updated {{ site.data.profile.last_reviewed }}</div></div></footer>
