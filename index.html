@@ -25,7 +25,7 @@ layout: default
 </div></section>
 <div class="shell divider"></div>
 <section class="section shell" id="publications"><div class="section-label"><span class="section-index">02/</span></div><div class="section-body">
-<div class="section-top"><h2>Selected work</h2><p>Preprints, conference papers, and workshop contributions.</p></div>
+<div class="section-top"><h2>Publications &amp; Preprints</h2><p>Preprints, conference papers, and workshop contributions.</p></div>
 <div class="publication-list">{% for paper in site.data.publications.publications %}<article class="publication"><div class="pub-year">{{ paper.year }}</div><div class="pub-content"><span class="pub-kind">{{ paper.type }}</span><h3>{{ paper.title }}</h3>
 <div class="pub-authors">{% for author in paper.authors %}{% if author.self %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
 <div class="pub-venue">{{ paper.venue }}</div>{% if paper.url %}<a class="paper-link" href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.url_label | default: 'Paper' }} ↗</a>{% endif %}</div></article>{% endfor %}</div></div></section>
@@ -44,7 +44,7 @@ layout: default
 {% if p.leadership.size > 0 %}
 <div class="shell divider"></div>
 <section class="section shell last-section" id="leadership"><div class="section-label"><span class="section-index">{% if site.posts.size > 0 %}05{% else %}04{% endif %}/</span></div><div class="section-body">
-<h2>Leadership &amp; Activities</h2>
+<h2>Services</h2>
 <div class="timeline">{% for item in p.leadership %}<div class="timeline-entry"><div class="timeline-date">{{ item.dates }}</div><div><h3>{{ item.role }}</h3><p>{{ item.organization }}</p></div></div>{% endfor %}</div>
 </div></section>
 {% endif %}

@@ -13,12 +13,13 @@
 </head>
 <body class="{{ page.layout_class }}">
 <header class="site-header"><div class="shell header-inner">
-<a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">m<span>.</span></span><span class="brand-name">minseop shin</span></a>
+<a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.data.profile.name }} homepage"><span class="brand-mark">m<span>.</span></span></a>
 <nav class="nav" aria-label="Main navigation">
 <a href="{{ '/#research' | relative_url }}">Research themes</a>
-<a href="{{ '/#publications' | relative_url }}">Publications</a>
+<a href="{{ '/#publications' | relative_url }}">Publications &amp; Preprints</a>
 {% if site.posts.size > 0 %}<a href="{{ '/notes/' | relative_url }}">Notes</a>{% endif %}
 <a href="{{ '/#background' | relative_url }}">Background</a>
+{% if site.data.profile.leadership.size > 0 %}<a href="{{ '/#leadership' | relative_url }}">Services</a>{% endif %}
 <a href="{{ '/cv/' | relative_url }}">CV</a>
 </nav></div></header>
 <main>{{ content }}</main>
